@@ -35,6 +35,7 @@ If `git pull` complains about changes to a notebook, save your version under a n
 | [`06_explore_covers`](notebooks/06_explore_covers.ipynb) | Explores and clusters video covers using DINOv2 embeddings | Shared corpus tables and covers | `~/explorations/covers/` |
 | [`07_select_annotation_items`](notebooks/07_select_annotation_items.ipynb) | Filters and samples text or comment rows for Annotation Studies | Shared corpus tables or bundled synthetic tables | Draft JSON in `~/annotation-drafts/` |
 | [`07a_sample_images`](notebooks/07a_sample_images.ipynb) | Samples covers, gallery images or frames with a post limit, stratification and a thumbnail check | Shared corpus tables and image files | Draft JSON in `~/annotation-drafts/` |
+| [`07b_sample_videos`](notebooks/07b_sample_videos.ipynb) | Samples one whole video per post | Shared posts table and MP4 files | Draft JSON in `~/annotation-drafts/` |
 | [`08_annotation_agreement`](notebooks/08_annotation_agreement.ipynb) | Measures Krippendorff's alpha and exports coder ratings | Annotation Studies **Export** JSON | Ratings and agreement summary in `~/annotation-work/` |
 | [`09_gold_dataset_and_classification`](notebooks/09_gold_dataset_and_classification.ipynb) | Exports verified gold labels and outlines classifier evaluation | Annotation Studies **Export** and **Review → Export final JSON** | Gold labels and a coverage manifest in `~/annotation-work/` |
 
@@ -60,6 +61,8 @@ Covers exclude photo posts without a cover. The coverage tables show this select
 ## Annotation Studies
 
 Use `07_select_annotation_items` to review and export a sample, then open **Services → Annotation Studies → Create study** in the Hub. The classroom pilot and test rounds use one TikTok caption per item. [Student Manual: Annotation Studies](https://github.com/michaelachmann/jupyter-workstation/blob/main/student-manual.md#10-annotation-studies)
+
+Use `07a_sample_images` for covers, galleries or frames, or `07b_sample_videos` for whole-video studies when video support is enabled in Annotation Studies.
 
 Use notebook 08 after independent coding and notebook 09 after adjudication. Both start with fictional data. For your study, keep the exports and results in your private workspace, outside this repository.
 
