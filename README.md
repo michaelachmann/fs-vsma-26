@@ -64,7 +64,7 @@ Use `07_select_annotation_items` to review and export a sample, then open **Serv
 
 Use `07a_sample_images` for covers, galleries or frames, or `07b_sample_videos` for whole-video studies when video support is enabled in Annotation Studies.
 
-Use notebook 08 after independent coding and notebook 09 after adjudication. Both start with fictional data. For your study, keep the exports and results in your private workspace, outside this repository.
+Use notebook 08 after independent coding. In notebook 09, use dashboard decisions or set `MAJORITY_FIELD` to resolve eligible disagreements by majority vote for one label field. Both notebooks start with fictional data. For your study, keep the exports and results in your private workspace, outside this repository.
 
 ## Tidy data
 
