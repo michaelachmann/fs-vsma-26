@@ -70,6 +70,8 @@ Use notebook 08 after independent coding. In notebook 09, use dashboard decision
 
 Notebooks 10 and 11 show how to turn a codebook into a prompt, compare prompts with and without labeled examples, and plan evaluation against the human labels exported by notebook 09. The demos run in a CPU workspace and send their inputs to the OpenAI API.
 
+The corpus sections in notebooks 10 and 11 read `texts.csv` and `images.csv` from the seminar mount. Notebook 11 previews covers, gallery images or frames inline in JupyterLab using the table's `Path` column. Each run writes equivalent `predictions.jsonl` and `predictions.csv` files plus its prompt and settings under `~/classification-runs/`. For a study, provide the original study-to-corpus ID mapping and join one run to notebook 09's gold labels on `study` and `item_id`. Keep IDs as strings when reading either CSV.
+
 ## Tidy data
 
 Each variable is a column, each observation is a row, and each type of observational unit is its own table. `04_build_tables` writes five linked tables to `/corpus/derived/tables/`. [Data preprocessing](https://social-media-lab.net/processing/preprocessing.html) · [Image and frame sampling](https://github.com/michaelachmann/social-media-lab-quarto/blob/main/processing/frame-sampling.qmd)
