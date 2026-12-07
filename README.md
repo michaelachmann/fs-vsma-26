@@ -38,6 +38,8 @@ If `git pull` complains about changes to a notebook, save your version under a n
 | [`07b_sample_videos`](notebooks/07b_sample_videos.ipynb) | Samples one whole video per post | Shared posts table and MP4 files | Draft JSON in `~/annotation-drafts/` |
 | [`08_annotation_agreement`](notebooks/08_annotation_agreement.ipynb) | Measures Krippendorff's alpha and exports coder ratings | Annotation Studies **Export** JSON | Ratings and agreement summary in `~/annotation-work/` |
 | [`09_gold_dataset_and_classification`](notebooks/09_gold_dataset_and_classification.ipynb) | Exports verified gold labels and outlines classifier evaluation | Annotation Studies **Export** and **Review → Export final JSON** | Gold labels and a coverage manifest in `~/annotation-work/` |
+| [`10_classify_text_openai`](notebooks/10_classify_text_openai.ipynb) | Compares zero-shot and few-shot topic classification for a TikTok caption | Fictional captions and an OpenAI API key | Labels displayed in the notebook |
+| [`11_classify_images_openai`](notebooks/11_classify_images_openai.ipynb) | Compares zero-shot and few-shot layout classification for a TikTok cover image | Synthetic images or a local image, and an OpenAI API key | Labels displayed in the notebook |
 
 `01_transcribe` is normally run once for the whole seminar, so check with your instructor before running it yourself. The same goes for the default strategies in `02_extract_frames`, `03_ocr` and `03b_clean_ocr`. Finished videos are skipped when a notebook runs again.
 
@@ -65,6 +67,8 @@ Use `07_select_annotation_items` to review and export a sample, then open **Serv
 Use `07a_sample_images` for covers, galleries or frames, or `07b_sample_videos` for whole-video studies when video support is enabled in Annotation Studies.
 
 Use notebook 08 after independent coding. In notebook 09, use dashboard decisions or set `MAJORITY_FIELD` to resolve eligible disagreements by majority vote for one label field. Both notebooks start with fictional data. For your study, keep the exports and results in your private workspace, outside this repository.
+
+Notebooks 10 and 11 show how to turn a codebook into a prompt, compare prompts with and without labeled examples, and plan evaluation against the human labels exported by notebook 09. The demos run in a CPU workspace and send their inputs to the OpenAI API.
 
 ## Tidy data
 
