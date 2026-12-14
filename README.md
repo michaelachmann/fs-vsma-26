@@ -40,6 +40,7 @@ If `git pull` complains about changes to a notebook, save your version under a n
 | [`09_gold_dataset_and_classification`](notebooks/09_gold_dataset_and_classification.ipynb) | Exports verified gold labels and outlines classifier evaluation | Annotation Studies **Export** and **Review → Export final JSON** | Gold labels and a coverage manifest in `~/annotation-work/` |
 | [`10_classify_text_openai`](notebooks/10_classify_text_openai.ipynb) | Compares zero-shot and few-shot topic classification for a TikTok caption | Fictional captions and an OpenAI API key | Labels displayed in the notebook |
 | [`11_classify_images_openai`](notebooks/11_classify_images_openai.ipynb) | Compares zero-shot and few-shot layout classification for a TikTok cover image | Synthetic images or a local image, and an OpenAI API key | Labels displayed in the notebook |
+| [`12_evaluate_classifications`](notebooks/12_evaluate_classifications.ipynb) | Compares saved single-label predictions against adjudicated gold labels on the same test items | Notebook 09 gold JSONL and one or more prediction JSONL or CSV exports | Coverage, accuracy, macro-F1, per-class metrics, and an error table |
 
 `01_transcribe` is normally run once for the whole seminar, so check with your instructor before running it yourself. The same goes for the default strategies in `02_extract_frames`, `03_ocr` and `03b_clean_ocr`. Finished videos are skipped when a notebook runs again.
 
@@ -70,7 +71,7 @@ Use notebook 08 after independent coding. In notebook 09, use dashboard decision
 
 Notebooks 10 and 11 show how to turn a codebook into a prompt, compare prompts with and without labeled examples, and plan evaluation against the human labels exported by notebook 09. The demos run in a CPU workspace and send their inputs to the OpenAI API.
 
-The corpus sections in notebooks 10 and 11 read `texts.csv` and `images.csv` from the seminar mount. Notebook 11 previews covers, gallery images or frames inline in JupyterLab using the table's `Path` column. Each run writes equivalent `predictions.jsonl` and `predictions.csv` files plus its prompt and settings under `~/classification-runs/`. For a study, provide the original study-to-corpus ID mapping and join one run to notebook 09's gold labels on `study` and `item_id`. Keep IDs as strings when reading either CSV.
+The corpus sections in notebooks 10 and 11 read `texts.csv` and `images.csv` from the seminar mount. Notebook 11 previews covers, gallery images or frames inline in JupyterLab using the table's `Path` column. Each run writes equivalent `predictions.jsonl` and `predictions.csv` files plus its prompt and settings under `~/classification-runs/`. Use the original study-to-corpus ID mapping when preparing a run. Notebook 12 joins its predictions to notebook 09's gold labels on `study` and `item_id` for the chosen field. It includes a fictional demo that runs locally without an API key.
 
 ## Tidy data
 
